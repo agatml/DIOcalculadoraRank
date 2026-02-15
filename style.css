@@ -1,0 +1,33 @@
+body {
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+html {
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.5rem;
+    
+}
+
+button {
+    border-radius: 15px;
+    padding: 0.2rem;
+    background-color: #d5d5d5;
+}
+
+#vitorias, #derrotas {
+    background-color: #d5d5d5;
+}
+
+#derrotas {
+    max-width: 50%;
+}
+
+#vitorias {
+    max-width: 53.5%;
+}

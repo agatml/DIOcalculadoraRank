@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora Rank</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <h2>Calculadora de Partidas Rankeadas</h2>
+
+    <label>Vitórias:</label>
+    <input type="number" id="vitorias" />
+    <br /><br />
+    <label>Derrotas:</label>
+    <input type="number" id="derrotas" />
+    <br /><br />
+
+    <button onclick="calcular()">Calcular Rank</button>
+
+    <h3 id="resultado"></h3>
+
+    <script src="./engine.js"></script>
+  </body>
+</html>
